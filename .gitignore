@@ -1,0 +1,60 @@
+# PlatformIO
+.pio/
+.arduino-cli-phase3/
+test-tmp/arduino-cli-core2017/
+.edge-phase4*/
+.vscode/
+
+# Secrets
+firmware-esp32s3/include/secrets.h
+firmware-arduino-ide/smart_parking_esp32s3/secrets.h
+include/secrets.h
+backend/.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Dữ liệu runtime
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/images/*
+data/exports/
+!data/images/.gitkeep
+
+# Models tạm thời hoặc cache
+*.log
+# Temporary test files
+/test-tmp/
+
+# Dashboard dependencies
+/dashboard/node_modules/
+/dashboard/dist/
+/dashboard/.cache/
+
+# Generated test artifacts
+/tests/artifacts/
+
+# Debug images and temporary databases
+/data/debug_*.jpg
+/data/test_scratch.db
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Launcher
+launcher/bin/
+launcher/build/
+launcher/.build-venv/
+/SmartParking.exe
+*.bak*
+
+.playwright-mcp/
